@@ -1,0 +1,61 @@
+name,skills,experience,location,expected_salary,availability,domain,projects
+Sandeep0,"Java,Spring,Hibernate,SQL",5,Delhi,5 LPA,yes,Java Developer,AI Assistant
+Anusha1,"Python,Django,API,SQL",5,Pune,12 LPA,no,Python Developer,Chatbot System
+Ashok2,"React,JavaScript,HTML,CSS",5,Delhi,4 LPA,yes,Frontend Developer,AI Assistant
+Sai3,"React,JavaScript,HTML,CSS",2,Hyderabad,12 LPA,yes,Frontend Developer,Stock Prediction
+Gopal4,"Node.js,Express,MongoDB,API",1,Pune,11 LPA,yes,Backend Developer,Fraud Detection
+Neha5,"Python,Django,API,SQL",1,Chennai,8 LPA,yes,Python Developer,Fraud Detection
+Bhavana6,"React,JavaScript,HTML,CSS",4,Pune,9 LPA,yes,Frontend Developer,AI Assistant
+Ramesh7,"Python,Deep Learning,TensorFlow,PyTorch",1,Bangalore,4 LPA,no,AI Engineer,AI Assistant
+Tejaswini8,"Python,Django,API,SQL",5,Hyderabad,12 LPA,yes,Python Developer,AI Assistant
+Madhavi9,"Java,Spring,Hibernate,SQL",5,Hyderabad,12 LPA,yes,Java Developer,AI Assistant
+Tejaswini10,"Node.js,Express,MongoDB,API",1,Bangalore,11 LPA,no,Backend Developer,AI Assistant
+Krishna11,"Node.js,Express,MongoDB,API",3,Pune,12 LPA,no,Backend Developer,E-commerce Platform
+Lakshmi12,"Node.js,Express,MongoDB,API",3,Delhi,5 LPA,yes,Backend Developer,Fraud Detection
+Dinesh13,"Node.js,Express,MongoDB,API",4,Bangalore,9 LPA,yes,Backend Developer,Chatbot System
+Varun14,"Node.js,Express,MongoDB,API",2,Delhi,7 LPA,no,Backend Developer,Chatbot System
+Anusha15,"Python,Django,API,SQL",3,Bangalore,4 LPA,no,Python Developer,AI Assistant
+Tejaswini16,"Node.js,Express,MongoDB,API",3,Pune,5 LPA,yes,Backend Developer,Fraud Detection
+Gopal17,"Python,Django,API,SQL",2,Chennai,4 LPA,yes,Python Developer,Portfolio Website
+Naveen18,"Python,Django,API,SQL",4,Hyderabad,7 LPA,yes,Python Developer,Fraud Detection
+Meena19,"React,JavaScript,HTML,CSS",4,Chennai,10 LPA,no,Frontend Developer,AI Assistant
+Sai20,"Python,Django,API,SQL",2,Bangalore,9 LPA,yes,Python Developer,E-commerce Platform
+Anupama21,"Node.js,Express,MongoDB,API",1,Hyderabad,12 LPA,no,Backend Developer,E-commerce Platform
+Priya22,"Python,Django,API,SQL",4,Delhi,4 LPA,no,Python Developer,Portfolio Website
+Rohit23,"React,Node.js,Python,SQL",3,Bangalore,4 LPA,yes,Full Stack Developer,Portfolio Website
+Nisha24,"Node.js,Express,MongoDB,API",5,Hyderabad,8 LPA,no,Backend Developer,E-commerce Platform
+Suresh25,"Python,Machine Learning,Pandas,NumPy",1,Pune,8 LPA,yes,Data Scientist,Stock Prediction
+Sandeep26,"Python,Machine Learning,Pandas,NumPy",5,Delhi,12 LPA,yes,Data Scientist,Fraud Detection
+Naveen27,"Java,Spring,Hibernate,SQL",2,Hyderabad,9 LPA,yes,Java Developer,E-commerce Platform
+Anupama28,"React,Node.js,Python,SQL",2,Delhi,10 LPA,yes,Full Stack Developer,Chatbot System
+Praveen29,"React,JavaScript,HTML,CSS",4,Pune,12 LPA,no,Frontend Developer,AI Assistant
+Naveen30,"Python,Deep Learning,TensorFlow,PyTorch",1,Pune,8 LPA,no,AI Engineer,Stock Prediction
+Mahesh31,"React,Node.js,Python,SQL",4,Delhi,4 LPA,no,Full Stack Developer,Chatbot System
+Ramesh32,"Python,Machine Learning,Pandas,NumPy",3,Bangalore,9 LPA,no,Data Scientist,Portfolio Website
+Tarun33,"React,JavaScript,HTML,CSS",5,Chennai,12 LPA,no,Frontend Developer,Fraud Detection
+Praveen34,"React,Node.js,Python,SQL",2,Delhi,10 LPA,yes,Full Stack Developer,Stock Prediction
+Ravi35,"Python,Django,API,SQL",1,Chennai,7 LPA,yes,Python Developer,AI Assistant
+Chandra36,"Java,Spring,Hibernate,SQL",2,Chennai,9 LPA,no,Java Developer,Fraud Detection
+Priya37,"Node.js,Express,MongoDB,API",1,Chennai,12 LPA,yes,Backend Developer,Stock Prediction
+Sathish38,"React,Node.js,Python,SQL",2,Chennai,6 LPA,yes,Full Stack Developer,AI Assistant
+Tejaswini39,"Python,Deep Learning,TensorFlow,PyTorch",2,Delhi,7 LPA,no,AI Engineer,Portfolio Website
+Sai40,"Python,Machine Learning,Pandas,NumPy",2,Hyderabad,10 LPA,yes,Data Scientist,Chatbot System
+Ramesh41,"Python,Machine Learning,Pandas,NumPy",2,Bangalore,11 LPA,yes,Data Scientist,Portfolio Website
+Sneha42,"Python,Django,API,SQL",3,Pune,7 LPA,no,Python Developer,E-commerce Platform
+Lokesh43,"Python,Django,API,SQL",3,Hyderabad,4 LPA,no,Python Developer,Chatbot System
+Bhavana44,"Python,Machine Learning,Pandas,NumPy",4,Delhi,8 LPA,no,Data Scientist,Chatbot System
+Anusha45,"React,Node.js,Python,SQL",5,Chennai,12 LPA,no,Full Stack Developer,Portfolio Website
+Venu46,"React,Node.js,Python,SQL",3,Pune,6 LPA,no,Full Stack Developer,Portfolio Website
+Arjun47,"React,Node.js,Python,SQL",2,Hyderabad,5 LPA,yes,Full Stack Developer,AI Assistant
+Praveen48,"Python,Deep Learning,TensorFlow,PyTorch",4,Delhi,8 LPA,yes,AI Engineer,E-commerce Platform
+Siri49,"Python,Machine Learning,Pandas,NumPy",3,Bangalore,7 LPA,no,Data Scientist,Chatbot System
+Ajay50,"Node.js,Express,MongoDB,API",2,Chennai,10 LPA,no,Backend Developer,Stock Prediction
+Varun51,"Python,Deep Learning,TensorFlow,PyTorch",2,Hyderabad,7 LPA,yes,AI Engineer,Fraud Detection
+Venu52,"Python,Deep Learning,TensorFlow,PyTorch",3,Pune,9 LPA,yes,AI Engineer,Fraud Detection
+Keerthi53,"Python,Django,API,SQL",2,Bangalore,8 LPA,yes,Python Developer,E-commerce Platform
+Nisha54,"Python,Machine Learning,Pandas,NumPy",5,Pune,9 LPA,no,Data Scientist,Fraud Detection
+Mahesh55,"Python,Machine Learning,Pandas,NumPy",5,Bangalore,4 LPA,yes,Data Scientist,E-commerce Platform
+Divya56,"Python,Deep Learning,TensorFlow,PyTorch",4,Hyderabad,12 LPA,yes,AI Engineer,Portfolio Website
+Suresh57,"React,Node.js,Python,SQL",4,Pune,6 LPA,no,Full Stack Developer,Stock Prediction
+Surya58,"React,Node.js,Python,SQL",5,Bangalore,8 LPA,no,Full Stack Developer,Chatbot System
+Keerthi59,"Python,Machine Learning,Pandas,NumPy",2,Chennai,7 LPA,yes,Data Scientist,Portfolio Website
